@@ -1,0 +1,14 @@
+....................                                                     [100%]
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.12.12-final-0 _______________
+
+Name                                                          Stmts   Miss  Cover   Missing
+-------------------------------------------------------------------------------------------
+system-observability/src/platform_observability/__init__.py       0      0   100%
+system-observability/src/platform_observability/cli.py           64     10    84%   15-16, 26-28, 62, 76-80
+system-observability/src/platform_observability/common.py        48      0   100%
+system-observability/src/platform_observability/store.py        220     15    93%   55, 61-63, 74-75, 95, 127, 129, 223, 244, 309, 385, 410-411
+-------------------------------------------------------------------------------------------
+TOTAL                                                           332     25    92%
+Required test coverage of 90% reached. Total coverage: 92.47%
+20 passed in 0.75s

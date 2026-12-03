@@ -1,0 +1,1 @@
+PASS: real metric persistence, Prometheus output, failure alert and durable outbox
