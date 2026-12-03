@@ -76,7 +76,12 @@ def redacted(value, depth=0):
 
 
 def finite(value):
-    if isinstance(value, bool) or not isinstance(value, (int, float)) or not math.isfinite(value):
+    if (
+        isinstance(value, bool)
+        or not isinstance(value, (int, float))
+        or abs(value) > 1.7976931348623157e308
+        or not math.isfinite(value)
+    ):
         raise ComponentError("Finite numeric value required")
     return float(value)
 
