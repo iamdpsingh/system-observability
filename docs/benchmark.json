@@ -1,0 +1,13 @@
+{
+  "component_id": 77,
+  "records": 500,
+  "workload": "500 durable counter updates and Prometheus export",
+  "elapsed_ms": 154.387,
+  "budget_ms": 5000,
+  "passed": true,
+  "environment": {
+    "python": "3.12.12",
+    "system": "Darwin",
+    "architecture": "arm64"
+  }
+}
