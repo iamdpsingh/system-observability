@@ -2,7 +2,7 @@
   "component_id": 77,
   "records": 500,
   "workload": "500 durable counter updates and Prometheus export",
-  "elapsed_ms": 137.124,
+  "elapsed_ms": 131.051,
   "budget_ms": 5000,
   "passed": true,
   "environment": {

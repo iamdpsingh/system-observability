@@ -1,12 +1,12 @@
 # Component 77 validation report
 
-Date: 2026-12-03 (Asia/Kolkata). Local tested application/source revision: `d99d40a8141843cfb8e5ae588fa00ec8950749cc`. Completion scope: documented standalone local version 0.1.0.
+Date: 2026-12-03 (Asia/Kolkata). Local tested application/source revision: `11e725dcffe5d86b5d8f385c380b36ef5a77f207`. Completion scope: documented standalone local version 0.1.0.
 
 ## Automated correctness and failure tests
 
 Command: `uv run pytest -q --cov=platform_observability --cov-report=term-missing --cov-fail-under=90`
 
-**20 passed**, no warnings, **92.47% statement coverage**; the predeclared 90% minimum passed. [Raw test and coverage output](test-results.txt). Test source records independent expected values/invariants, rejected inputs, failure/restart behavior and concurrency where applicable. Coverage does not certify correctness/security by itself.
+**21 passed**, no warnings, **92.47% statement coverage**; the predeclared 90% minimum passed. [Raw test and coverage output](test-results.txt). Test source records independent expected values/invariants, rejected inputs, failure/restart behavior and concurrency where applicable. Coverage does not certify correctness/security by itself.
 
 ## Executable checks
 
@@ -18,7 +18,7 @@ Command: `uv run pytest -q --cov=platform_observability --cov-report=term-missin
 
 ## Performance evidence
 
-`uv run python scripts/benchmark.py`: 500 durable counter updates and Prometheus export. Measured **137.124 ms**, passing the predeclared **5000 ms** local regression budget. [Environment, workload and raw measurements](benchmark.json).
+`uv run python scripts/benchmark.py`: 500 durable counter updates and Prometheus export. Measured **131.051 ms**, passing the predeclared **5000 ms** local regression budget. [Environment, workload and raw measurements](benchmark.json).
 
 The workload is 500 synthetic records/operations on local Darwin/arm64 with Python 3.12.12. This is not a production throughput, latency SLO or institutional-capacity claim.
 
