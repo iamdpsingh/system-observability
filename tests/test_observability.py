@@ -230,3 +230,10 @@ def test_prefixed_credential_fields_are_redacted(env):
     assert fields == {"db_password": "[REDACTED]", "secret_key": "[REDACTED]"}
     with pytest.raises(ComponentError):
         t.define("unsafe", labels=["db_password"])
+
+
+def test_overflowing_integer_is_rejected_without_native_overflow(env):
+    t, _ = env
+    t.define("bounded")
+    with pytest.raises(ComponentError):
+        t.observe("bounded", 10**400)
